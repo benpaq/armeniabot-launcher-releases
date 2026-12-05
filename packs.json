@@ -1,5 +1,5 @@
 {
-  "about": "The games ready in the armeniabot Activities PC app, read by the app when it opens. Every game not listed shows 'Not available yet'. Built-in games: { \"builtin\": true }. Game packs: { title, version, prefix, url, size, sha256, rom } (scripts/make-pack.js in the source repo prints the entry). Pack zips are releases named pack-<id>-<version> here, never marked latest. Packs never contain ROMs.",
+  "about": "The games ready in the armeniabot Activities PC app, read by the app when it opens. Every game not listed shows 'Not available yet'. Built-in games: { \"builtin\": true }. Games the player adds with INSTALL but that play straight from the bot (nothing downloads): { \"builtin\": true, \"online\": true }. Game packs: { title, version, prefix, url, size, sha256, rom } (scripts/make-pack.js in the source repo prints the entry). Pack zips are releases named pack-<id>-<version> here, never marked latest. Packs never contain ROMs.",
   "games": {
     "daily": {
       "builtin": true,
@@ -8,6 +8,21 @@
     "battles": {
       "builtin": true,
       "title": "PVP Battles"
+    },
+    "rogue": {
+      "builtin": true,
+      "online": true,
+      "title": "PokéRogue"
+    },
+    "waddle": {
+      "builtin": true,
+      "online": true,
+      "title": "Club Penguin"
+    },
+    "fusion": {
+      "builtin": true,
+      "online": true,
+      "title": "Pokémon Infinite Fusion"
     }
   }
 }
