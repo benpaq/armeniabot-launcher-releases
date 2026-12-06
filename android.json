@@ -1,0 +1,7 @@
+{
+  "about": "The games ready in the Android app (read when the app opens). Every one plays straight from the bot.",
+  "games": {
+    "daily": { "title": "ArmeniamonDaily" },
+    "battles": { "title": "PVP Battles" }
+  }
+}
