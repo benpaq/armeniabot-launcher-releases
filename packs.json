@@ -9,6 +9,11 @@
       "builtin": true,
       "title": "PVP Battles"
     },
+    "home": {
+      "builtin": true,
+      "online": true,
+      "title": "Armiinia Home"
+    },
     "rogue": {
       "builtin": true,
       "online": true,
